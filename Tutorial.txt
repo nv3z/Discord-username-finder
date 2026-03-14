@@ -1,0 +1,11 @@
+you will need to install requests
+pip install requests
+
+HOW TO GET YOUR DISCORD TOKEN:
+#  1. Open Discord in your browser (discord.com/app)
+#  2. Press F12 to open DevTools
+#  3. Go to the "Network" tab
+#  4. Press Ctrl+R to reload
+#  5. Click any request to discord.com
+#  6. Look in "Request Headers" for "authorization"
+#  7. Copy that value and paste it below
